@@ -1,6 +1,6 @@
 {
 	"Name": "Midnight Trials Season 4",
-	"Version": 1796302581,
+	"Version": 1796302631,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "Al",
 	"Tiers": [
@@ -1978,13 +1978,19 @@
 				497,
 				498
 			],
-			"ItemWhitelist": [],
+			"ItemWhitelist": [
+				0,
+				5
+			],
 			"AddonWhitelist": {
 				"Firecracker": {
 					"Addons": []
 				},
 				"Flashlight": {
-					"Addons": []
+					"Addons": [
+						2,
+						4
+					]
 				},
 				"Med-Kit": {
 					"Addons": []
