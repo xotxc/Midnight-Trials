@@ -1,6 +1,6 @@
 {
 	"Name": "Midnight Trials Season 4",
-	"Version": 1796558503,
+	"Version": 1797216824,
 	"MaxPerkRepetition": 1,
 	"GlobalNotes": "",
 	"Tiers": [
@@ -174,7 +174,18 @@
 				"242"
 			],
 			"SurvivorComboPerkBans": [
-				[]
+				[
+					"246",
+					"101"
+				],
+				[
+					"128",
+					"69"
+				],
+				[
+					"128",
+					"50"
+				]
 			],
 			"KillerComboPerkBans": [
 				[
@@ -192,6 +203,7 @@
 			"SurvivorIndvPerkBans": [],
 			"KillerIndvPerkBans": [
 				"245",
+				"219",
 				"220"
 			],
 			"SurvivorComboPerkBans": [],
@@ -225,6 +237,7 @@
 				"102",
 				"109",
 				"121",
+				"127",
 				"128",
 				"36"
 			],
@@ -1194,9 +1207,15 @@
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
 			"KillerComboPerkBans": [],
-			"SurvivorIndvPerkBans": [],
+			"SurvivorIndvPerkBans": [
+				"58",
+				"67",
+				"68"
+			],
 			"SurvivorComboPerkBans": [],
-			"SurvivorWhitelistedPerks": [],
+			"SurvivorWhitelistedPerks": [
+				"127"
+			],
 			"SurvivorWhitelistedComboPerks": [],
 			"KillerWhitelistedPerks": [],
 			"KillerWhitelistedComboPerks": [],
@@ -1720,7 +1739,16 @@
 			],
 			"AntiFacecampPermitted": false,
 			"KillerIndvPerkBans": [],
-			"KillerComboPerkBans": [],
+			"KillerComboPerkBans": [
+				[
+					"160",
+					"250"
+				],
+				[
+					"160",
+					"317"
+				]
+			],
 			"SurvivorIndvPerkBans": [],
 			"SurvivorComboPerkBans": [],
 			"SurvivorWhitelistedPerks": [],
@@ -1777,8 +1805,14 @@
 					"Addons": []
 				}
 			},
-			"SurvivorOfferings": [],
-			"KillerOfferings": []
+			"SurvivorOfferings": [
+				0,
+				2,
+				5
+			],
+			"KillerOfferings": [
+				5
+			]
 		},
 		{
 			"Name": "The Twins",
